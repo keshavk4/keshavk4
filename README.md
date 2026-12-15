@@ -29,11 +29,11 @@ Software Developer at Triangle Syscom Private Limited, with about 2.5 years of e
 ## Featured projects
 
 - **[aws-devops-platform](https://github.com/keshavk4/aws-devops-platform)** — Flagship, in progress. Terraform, ECS Fargate, GitHub Actions, Prometheus/Grafana, and DevSecOps for a Node.js/TypeScript service on AWS.
+- **[k8s-gitops-platform](https://github.com/keshavk4/k8s-gitops-platform)** — Flagship, in progress. Kubernetes GitOps platform: Helm, Argo CD app-of-apps, kube-prometheus-stack and Loki, Kyverno policies, and EKS Terraform, runnable on kind.
 - **[random-word-api](https://github.com/keshavk4/random-word-api)** — Node.js and TypeScript API that returns a random English word with its definition and pronunciation. [Live endpoint](https://random-word-api-xi.vercel.app/word)
 - **[shrinky-web](https://github.com/keshavk4/shrinky-web)** — URL shortener built with Next.js, MongoDB, and Node.js. [Live site](https://shrinky-xi.vercel.app/)
 - **[weatherly-web](https://github.com/keshavk4/weatherly-web)** — Next.js and TypeScript app for current weather by city, including temperature, humidity, and wind. [Live site](https://weatherly-xi.vercel.app/)
 - **[push-notification](https://github.com/keshavk4/push-notification)** — Expo (React Native) app that initializes OneSignal and requests Android notification permission.
-- **[random-mac-generator](https://github.com/keshavk4/random-mac-generator)** — Bash script that sets a random MAC address on a Linux wireless interface with macchanger.
 
 ## GitHub
 
